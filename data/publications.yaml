@@ -101,6 +101,21 @@
     pdf: ""
     code: ""
 
+- id: "pnp-ns-drag-steric"
+  group: "preprint"
+  year: 2026
+  title: "Global Dynamics of Finite-energy Weak Solutions to a Poisson--Nernst--Planck--Navier--Stokes System with Interspecies Drag and Steric Effects"
+  authors:
+    - name: "Baoli Hao"
+      me: true
+    - name: "Fanze Kong"
+    - name: "Chun Liu"
+  venue: "Preprint, 2026"
+  links:
+    arxiv: "https://arxiv.org/abs/2611.38483"
+    pdf: ""
+    code: ""
+
 
 - id: "event-structured-pinn"
   group: "preprint"
