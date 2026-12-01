@@ -52,6 +52,39 @@
     code: ""
 
 
+- id: "crime-learning-part1"
+  group: "preprint"
+  year: 2026
+  title: "Model-based learning of urban crime dynamics, Part I: identifiability and information loss"
+  authors:
+    - name: "Baoli Hao"
+      me: true
+    - name: "Annalisa Quaini"
+    - name: "Ming Zhong"
+  venue: "Preprint, 2026"
+  links:
+    arxiv: "https://arxiv.org/abs/2611.36318"
+    pdf: ""
+    code: ""
+
+- id: "crime-AA"
+  group: "preprint"
+  year: 2026
+  title: "Coupled and fully decoupled approaches for a chemotaxis-type model of urban crime"
+  authors:
+    - name: "Tim B\"urchner"
+    - name: "Baoli Hao"
+      me: true
+    - name: "Yunhui He"
+    - name: "Ming Zhong"
+    - name: "Annalisa Quaini"
+  venue: "Preprint, 2026"
+  links:
+    arxiv: "https://arxiv.org/abs/2611.35926"
+    pdf: ""
+    code: ""
+
+
 - id: "pnp-drag-steric"
   group: "preprint"
   year: 2026
