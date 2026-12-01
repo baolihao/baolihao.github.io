@@ -117,9 +117,16 @@
     code: ""
 
 
+
+
+
+# ============================================================
+# Published and accepted papers
+# ============================================================
+
 - id: "event-structured-pinn"
-  group: "preprint"
-  year: 2026
+  group: "published"
+  year: 2027
   title: "Event-Structured Physics-Informed Neural Networks for Differentiable Critical Clearing Boundaries"
   authors:
     - name: "Baoli Hao"
@@ -127,16 +134,11 @@
     - name: "Chenxi Hu"
     - name: "Ming Zhong"
     - name: "Ren Wang"
-  venue: "Preprint, 2026"
+  venue: "Proceedings of the 41st AAAI Conference on Artificial Intelligence (AAAI-27), accepted"
   links:
     arxiv: "https://arxiv.org/abs/2607.27681"
     pdf: ""
     code: ""
-
-
-# ============================================================
-# Published and accepted papers
-# ============================================================
 
 - id: "phase-field-micropolar"
   group: "published"
