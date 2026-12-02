@@ -176,7 +176,7 @@
 
 - id: "stiff-pinns"
   group: "published"
-  year: 2026
+  year: 2027
   title: "Stability in Training PINNs for Stiff PDEs: Why Initial Conditions Matter"
   authors:
     - name: "Baoli Hao"
@@ -185,7 +185,7 @@
     - name: "Ulisses Braga-Neto"
     - name: "Lifan Wang"
     - name: "Ming Zhong"
-  venue: "Foundations of Data Science, 2026"
+  venue: "Foundations of Data Science, 13, 32–65, 2027"
   links:
     pdf: "/files/publications/stiff-pinns-2026.pdf"
     doi: "https://doi.org/10.3934/fods.2026016"
